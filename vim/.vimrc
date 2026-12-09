@@ -1,6 +1,6 @@
 
 "system
-execute pathogen#infect()
+silent! execute pathogen#infect()
 syntax on
 filetype plugin indent on
 set clipboard=unnamed
@@ -62,10 +62,15 @@ set background=dark
 "    au ColorScheme saturnite hi Normal ctermbg=NONE
 "augroup END
 
-"colorscheme saturnite
-"colorscheme embark
-colorscheme lucius
-"colorscheme alduin
+try
+  "colorscheme saturnite
+  "colorscheme embark
+  colorscheme lucius
+  "colorscheme alduin
+catch /^Vim\%((\a\+)\)\=:E185/
+  colorscheme desert
+endtry
+
 
 "Set line number colors, after global colorscheme
 hi LineNr       term=bold cterm=bold ctermfg=2 guifg=#b3ffff guibg=#050505
