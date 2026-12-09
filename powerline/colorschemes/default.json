@@ -42,8 +42,9 @@
 		"player":                     { "fg": "gray10", "bg": "black", "attrs": [] },
 		"user":                       { "fg": "black", "bg": "steelblue", "attrs": ["bold"] },
 		"branch":                     { "fg": "black", "bg": "gray2", "attrs": [] },
-		"branch_dirty":               { "fg": "brightyellow", "bg": "darkestblue", "attrs": [] },
 		"branch_clean":               { "fg": "gray9", "bg": "gray2", "attrs": [] },
+		"branch_dirty":               { "fg": "brightyellow", "bg": "darkestblue", "attrs": [] },
+		"branch_detached":            { "fg": "white", "bg": "mediumpurple", "attrs": [] },
 		"branch:divider":             { "fg": "gray7", "bg": "gray2", "attrs": [] },
 		"stash":                      "branch_dirty",
 		"stash:divider":              "branch:divider",
@@ -53,11 +54,11 @@
 		"virtualenv":                 { "fg": "white",           "bg": "darkcyan", "attrs": [] },
 		"attached_clients":           { "fg": "gray8",           "bg": "gray0", "attrs": [] },
 		"gitstatus":                  { "fg": "white_red",       "bg": "black", "attrs": [] },
-        "gitstatus_branch":           { "fg": "black",           "bg": "black", "attrs": [] },
+                "gitstatus_branch":           { "fg": "black",           "bg": "black", "attrs": [] },
 		"gitstatus_branch_clean":     { "fg": "green",           "bg": "gray2", "attrs": [] },
-        "gitstatus_branch_dirty":     { "fg": "black",           "bg": "brightgreen", "attrs": ["bold"] },
-        "gitstatus_branch_detached":  { "fg": "mediumpurple",    "bg": "gray2", "attrs": [] },
-        "gitstatus_tag":              { "fg": "darkcyan",        "bg": "gray2", "attrs": [] },
+                "gitstatus_branch_dirty":     { "fg": "black",           "bg": "brightgreen", "attrs": ["bold"] },
+                "gitstatus_branch_detached":  { "fg": "mediumpurple",    "bg": "gray2", "attrs": [] },
+                "gitstatus_tag":              { "fg": "darkcyan",        "bg": "gray2", "attrs": [] },
 		"gitstatus_behind":           { "fg": "gray10",          "bg": "gray2", "attrs": [] },
 		"gitstatus_ahead":            { "fg": "gray10",          "bg": "gray2", "attrs": [] },
 		"gitstatus_staged":           { "fg": "green",           "bg": "gray2", "attrs": [] },
@@ -65,6 +66,6 @@
 		"gitstatus_changed":          { "fg": "mediumorange",    "bg": "darkestblue", "attrs": [] },
 		"gitstatus_untracked":        { "fg": "brightestorange", "bg": "gray2", "attrs": [] },
 		"gitstatus_stashed":          { "fg": "darkblue",        "bg": "gray2", "attrs": [] },
-        "gitstatus:divider":      { "fg": "gray8",               "bg": "gray2", "attrs": [] }
+                "gitstatus:divider":      { "fg": "gray8",               "bg": "gray2", "attrs": [] }
 	}
 }
